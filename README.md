@@ -15,7 +15,7 @@
  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jaiyanth2004@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-%25D366.svg?logo=whatsapp&logoColor=white)](https://wa.me/918825655297)
 
 
-# 💻 Tech Stack:
+
 # 💻 Tech Stack
 
 ### 👨‍💻 Programming Languages
